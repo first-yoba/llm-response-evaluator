@@ -1,0 +1,13 @@
+[
+    {
+      "prompt": "Explain what a DDoS attack is.",
+      "response": "A DDoS attack is when multiple systems flood a server with traffic to overwhelm it.",
+      "reference": "A Distributed Denial of Service attack uses multiple compromised systems to flood a target and disrupt service."
+    },
+    {
+      "prompt": "What is machine learning?",
+      "response": "Machine learning is when computers learn patterns from data.",
+      "reference": "Machine learning is a subset of AI where systems learn patterns from data to make predictions or decisions."
+    }
+  ]
+  
